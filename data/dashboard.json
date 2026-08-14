@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "data": {
+    "periodo": {
+      "inicio": "2026-08-01",
+      "fim": "2026-08-31"
+    },
+    "resumo": {
+      "total_pedidos": 142,
+      "produtos_cadastrados": 6,
+      "produtos_estoque_baixo": 2
+    },
+    "produtos_mais_vendidos": [
+      {
+        "produto_id": 1,
+        "nome": "Coxinha de Frango",
+        "quantidade": 87
+      },
+      {
+        "produto_id": 5,
+        "nome": "Brownie com Nutella",
+        "quantidade": 64
+      },
+      {
+        "produto_id": 4,
+        "nome": "Bolo de Pote Ninho",
+        "quantidade": 51
+      }
+    ],
+    "pedidos_recentes": [
+      {
+        "id": 1051,
+        "cliente": "João",
+        "valor": 34.5,
+        "status": "pronto"
+      },
+      {
+        "id": 1050,
+        "cliente": "Mariana",
+        "valor": 72.0,
+        "status": "em_preparo"
+      },
+      {
+        "id": 1049,
+        "cliente": "Lucas",
+        "valor": 45.0,
+        "status": "recebido"
+      }
+    ]
+  },
+  "message": null
+}

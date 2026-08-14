@@ -1,0 +1,12 @@
+{
+  "success": true,
+  "data": [
+    {"id": 1, "nome": "Coxinha de Frango", "categoria": "Salgados", "preco": 4.50, "estoque": 120, "descricao": "Coxinha crocante com recheio cremoso de frango.", "imagem": "coxinha.png", "ativo": true},
+    {"id": 2, "nome": "Hambúrguer com Cheddar", "categoria": "Salgados", "preco": 14.00, "estoque": 4, "descricao": "Hambúrguer artesanal com cheddar.", "imagem": "hamburguer.png", "ativo": true},
+    {"id": 3, "nome": "Cachorro-quente", "categoria": "Salgados", "preco": 12.00, "estoque": 22, "descricao": "Cachorro-quente completo.", "imagem": "cachorro quente.png", "ativo": true},
+    {"id": 4, "nome": "Bolo de Pote Ninho", "categoria": "Doces", "preco": 10.00, "estoque": 36, "descricao": "Bolo de pote com creme de leite Ninho.", "imagem": "bolo.png", "ativo": true},
+    {"id": 5, "nome": "Brownie com Nutella", "categoria": "Doces", "preco": 9.00, "estoque": 5, "descricao": "Brownie de chocolate com cobertura de Nutella.", "imagem": "brownie.png", "ativo": true},
+    {"id": 6, "nome": "Refrigerante lata", "categoria": "Bebidas", "preco": 6.00, "estoque": 48, "descricao": "Refrigerante gelado em lata.", "imagem": "coca.png", "ativo": true}
+  ],
+  "message": null
+}

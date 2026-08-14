@@ -1,0 +1,70 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": 1052,
+      "cliente": "Ana",
+      "itens": [
+        {
+          "produto_id": 1,
+          "nome": "Coxinha de Frango",
+          "quantidade": 2,
+          "preco_unitario": 4.5
+        }
+      ],
+      "valor": 9.0,
+      "status": "recebido",
+      "tipo_recebimento": "retirada",
+      "retirada_em": "2026-08-13T18:00:00-03:00"
+    },
+    {
+      "id": 1051,
+      "cliente": "João",
+      "itens": [
+        {
+          "produto_id": 1,
+          "nome": "Coxinha de Frango",
+          "quantidade": 5,
+          "preco_unitario": 4.5
+        }
+      ],
+      "valor": 22.5,
+      "status": "pronto",
+      "tipo_recebimento": "retirada",
+      "retirada_em": "2026-08-13T15:00:00-03:00"
+    },
+    {
+      "id": 1050,
+      "cliente": "Mariana",
+      "itens": [
+        {
+          "produto_id": 5,
+          "nome": "Brownie com Nutella",
+          "quantidade": 8,
+          "preco_unitario": 9.0
+        }
+      ],
+      "valor": 72.0,
+      "status": "em_preparo",
+      "tipo_recebimento": "retirada",
+      "retirada_em": "2026-08-13T16:30:00-03:00"
+    },
+    {
+      "id": 1049,
+      "cliente": "Lucas",
+      "itens": [
+        {
+          "produto_id": 3,
+          "nome": "Cachorro-quente",
+          "quantidade": 2,
+          "preco_unitario": 12.0
+        }
+      ],
+      "valor": 24.0,
+      "status": "recebido",
+      "tipo_recebimento": "retirada",
+      "retirada_em": "2026-08-13T17:30:00-03:00"
+    }
+  ],
+  "message": null
+}

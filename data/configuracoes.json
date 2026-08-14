@@ -1,0 +1,7 @@
+{
+  "app": {"nome": "Yummy"},
+  "pedido": {"formas_recebimento": ["retirada"]},
+  "estoque": {"limite_estoque_baixo": 5},
+  "termos": {"versao": "1.0", "url": "/documentos/termos-de-uso.php"},
+  "privacidade": {"versao": "1.0", "url": "/documentos/politica-de-privacidade.php"}
+}
